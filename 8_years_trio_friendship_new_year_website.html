@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d2d">
+<title>8 Years, 3 Hearts — Our Friendship Story</title>
+<style>
+:root{--pink:#ffabc7;--gold:#ffe0a6;--cream:#fff5f1;--muted:#e9cbdc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font-family:Georgia,serif;background:radial-gradient(ellipse at 10% 5%,#71345e 0,transparent 34%),radial-gradient(ellipse at 95% 40%,#4d2c69 0,transparent 32%),linear-gradient(150deg,#10091f,#21102f 55%,#35182f);overflow-x:hidden}
+#stars,#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;color:#ffe8be;animation:twinkle 2.3s infinite alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(.55)}}
+.container{position:relative;z-index:1;width:min(920px,100%);margin:auto;padding:22px 17px 60px}
+.top{text-align:center;padding:24px 0 12px}
+.eyebrow{font:10px/1.5 Arial,sans-serif;letter-spacing:4px;color:#ffd3e2}
+h1{font-size:clamp(44px,10vw,88px);line-height:.98;margin:18px 0;color:var(--gold);text-shadow:0 0 35px #ff9fc044}
+h1 span{color:var(--pink);font-style:italic}
+.lead{max-width:660px;margin:15px auto;color:#f8dfe9;font-size:clamp(16px,3.7vw,21px);line-height:1.75}
+.pill{display:inline-block;border:1px solid #ffdaeb66;border-radius:40px;padding:9px 17px;color:#ffe3c0;font:10px Arial;letter-spacing:2px}
+.nav{position:sticky;top:0;z-index:5;display:flex;gap:7px;justify-content:center;flex-wrap:wrap;padding:10px 5px;background:#170d2ddc;backdrop-filter:blur(12px);border-block:1px solid #ffffff18}
+.nav a{color:#ffe6ed;text-decoration:none;font:11px Arial;padding:9px 12px;border-radius:25px;border:1px solid #ffffff20}
+.nav a:hover{background:#ffffff19}
+section{scroll-margin-top:85px;margin:24px 0}
+.glass{border:1px solid #ffd9e455;border-radius:27px;padding:25px 21px;background:linear-gradient(145deg,#ffffff16,#ffffff08);backdrop-filter:blur(12px);box-shadow:0 18px 55px #09051370}
+.center{text-align:center}
+h2{font-size:clamp(30px,7vw,48px);color:#ffe2c2;margin:8px 0 17px}
+h3{font-size:22px;color:#ffd7e3;margin:8px 0}
+p{font-size:17px;line-height:1.8;color:#ffeff1}
+.big8{font:bold clamp(100px,25vw,190px)/.9 Arial,sans-serif;letter-spacing:-12px;background:linear-gradient(#fff5d5,#f0b7a0 50%,#ff9fbe);color:transparent;background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 8px 28px #ff9fc055);margin:18px 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.person{padding:17px 8px;border-radius:20px;background:#ffffff0c;border:1px solid #ffffff22}
+.avatar{width:56px;height:56px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:27px;background:linear-gradient(135deg,#ffe0a6,#ff9fbe);color:#441a3d;box-shadow:0 0 24px #ff9fbe33}
+.person strong{display:block;font-size:clamp(13px,3.4vw,19px);color:#ffe6d4;overflow-wrap:anywhere}
+.person small{display:block;margin-top:5px;color:#eacbda;font:10px Arial;letter-spacing:1px}
+.timeline{display:grid;gap:13px;margin-top:20px}
+.moment{display:grid;grid-template-columns:58px 1fr;gap:14px;align-items:start;text-align:left;padding:15px;border-radius:18px;background:#ffffff0b;border:1px solid #ffffff1b}
+.moment .num{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#ffb5cc20;color:#ffcad9;font:bold 18px Arial}
+.moment h3{margin:1px 0 4px;font-size:19px}
+.moment p{font-size:14px;margin:0;color:#efdce7}
+.quote{font-size:clamp(20px,4.5vw,29px);line-height:1.6;color:#ffe6d2;font-style:italic}
+.heart{color:#ff9fbd;display:inline-block;animation:pulse 1.35s infinite}
+@keyframes pulse{50%{transform:scale(1.22)}}
+.editgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:block;text-align:left;color:#ffd4e1;font:10px Arial;letter-spacing:1.5px}
+input,textarea{width:100%;margin-top:7px;padding:13px;border-radius:12px;border:1px solid #ffffff3b;background:#140c25;color:#fff;font:15px Arial;outline:none}
+textarea{min-height:115px;resize:vertical}
+.full{grid-column:1/-1}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 0}
+button{border:0;border-radius:30px;padding:13px 19px;background:linear-gradient(110deg,#ffe5b4,#ff9fbd);color:#35142e;font-weight:bold;cursor:pointer}
+button.secondary{background:#ffffff13;color:#fff0f2;border:1px solid #ffffff44}
+.hint{font:12px/1.7 Arial;color:#e9cbdc}
+footer{text-align:center;padding:25px 0 10px;color:#f1cbdc;font:10px Arial;letter-spacing:2px}
+.floating{position:fixed;bottom:-35px;z-index:2;pointer-events:none;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-115vh) translateX(var(--dx)) rotate(40deg);opacity:0}}
+@media(max-width:560px){.three{gap:6px}.person{padding:13px 4px}.avatar{width:47px;height:47px}.glass{padding:22px 16px}.editgrid{grid-template-columns:1fr}.full{grid-column:auto}.nav a{padding:8px 9px;font-size:10px}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div id="confetti"></div>
+<div class="container">
+<header class="top">
+ <div class="eyebrow">A FRIENDSHIP THAT BECAME FAMILY</div>
+ <h1>8 Years of<br><span>Us Three</span> ✨</h1>
+ <p class="lead">Three different people. One crazy little team. A thousand memories, endless laughter, and a friendship that keeps choosing each other.</p>
+ <div class="pill">HAPPY NEW YEAR 2027 • TRIO FOREVER</div>
+</header>
+<nav class="nav">
+ <a href="#story">Our Story</a><a href="#trio">The Trio</a><a href="#memories">Memories</a><a href="#letter">Our Wish</a><a href="#personalise">Personalise</a>
+</nav>
+
+<section id="story" class="glass center">
+ <div class="eyebrow">CHAPTER 01 • THE JOURNEY</div>
+ <div class="big8">8</div>
+ <h2>Years. Countless memories.</h2>
+ <p>From random conversations to unforgettable adventures, from silly fights to endless support — somehow, every chapter became better because we had each other.</p>
+ <div class="quote">“Some friendships are not made by time. They are made by the people who stay.” <span class="heart">♥</span></div>
+</section>
+
+<section id="trio" class="glass center">
+ <div class="eyebrow">CHAPTER 02 • THE THREE MUSKETEERS</div>
+ <h2>One Trio. Three Hearts. 💗</h2>
+ <div class="three">
+  <div class="person"><div class="avatar">🌷</div><strong id="n1show">Bestie One</strong><small>THE CHAOS MAKER</small></div>
+  <div class="person"><div class="avatar">🦋</div><strong id="n2show">Bestie Two</strong><small>THE PEACE KEEPER</small></div>
+  <div class="person"><div class="avatar">⭐</div><strong id="n3show">Bestie Three</strong><small>THE FUN ONE</small></div>
+ </div>
+ <p>Different personalities, same madness. We may roast each other all day, but nobody gets to mess with our trio. 😌</p>
+</section>
+
+<section id="memories" class="glass center">
+ <div class="eyebrow">CHAPTER 03 • LITTLE MOMENTS, BIG MEMORIES</div>
+ <h2>Our Friendship Timeline 📸</h2>
+ <p>Eight years of stories that deserve their own movie.</p>
+ <div class="timeline">
+  <div class="moment"><div class="num">01</div><div><h3>The Beginning</h3><p>When three ordinary lives accidentally found their favourite people.</p></div></div>
+  <div class="moment"><div class="num">02</div><div><h3>The Inside Jokes</h3><p>Laughing at things nobody else understands. Our own little language.</p></div></div>
+  <div class="moment"><div class="num">03</div><div><h3>The Tough Days</h3><p>Showing up, listening, supporting, and reminding each other we are never alone.</p></div></div>
+  <div class="moment"><div class="num">04</div><div><h3>All the Crazy Plans</h3><p>Last-minute ideas, random photos, long talks and memories we will replay forever.</p></div></div>
+  <div class="moment"><div class="num">05</div><div><h3>Still Us, Always</h3><p>Eight years later, still laughing, still growing, still a team of three.</p></div></div>
+ </div>
+</section>
+
+<section id="letter" class="glass center">
+ <div class="eyebrow">CHAPTER 04 • A NOTE FOR MY TWO FAVOURITE HUMANS</div>
+ <h2>Dear My Two Besties, 💌</h2>
+ <p id="wishShow">Eight years ago, I had no idea that two people would become such a beautiful part of my life. Thank you for every laugh, every stupid plan, every little fight that ended in laughter, and every moment you stood by me. Life keeps changing, but I hope one thing never changes — us. May 2027 bring us more trips, more pictures, more success, more midnight talks and a million reasons to smile. No matter where life takes us, our trio will always have a special place in my heart. Love you both endlessly! ❤️</p>
+ <div class="quote">“New year, new adventures — same three idiots.” <span class="heart">♥</span></div>
+ <div class="year" style="font:bold clamp(55px,14vw,100px) Arial;color:#ffdbab;margin:22px 0 8px">2027</div>
+ <div class="eyebrow">365 NEW DAYS • 3 BEST FRIENDS • INFINITE MEMORIES</div>
+</section>
+
+<section id="personalise" class="glass center">
+ <div class="eyebrow">MAKE THIS WEBSITE YOURS</div>
+ <h2>Put Your Trio's Names ✨</h2>
+ <p class="hint">Change the three names and write your own message. Tap update to personalise the whole page.</p>
+ <div class="editgrid">
+  <label>FRIEND 1<input id="n1" value="Bestie One" maxlength="35"></label>
+  <label>FRIEND 2<input id="n2" value="Bestie Two" maxlength="35"></label>
+  <label class="full">FRIEND 3<input id="n3" value="Bestie Three" maxlength="35"></label>
+  <label class="full">YOUR FRIENDSHIP MESSAGE<textarea id="wish">Eight years ago, I had no idea that two people would become such a beautiful part of my life. Thank you for every laugh, every stupid plan, every little fight that ended in laughter, and every moment you stood by me. Life keeps changing, but I hope one thing never changes — us. May 2027 bring us more trips, more pictures, more success, more midnight talks and a million reasons to smile. No matter where life takes us, our trio will always have a special place in my heart. Love you both endlessly! ❤️</textarea></label>
+ </div>
+ <div class="buttons"><button onclick="updatePage()">Update our trio website ♥</button><button class="secondary" onclick="sharePage()">Share website ↗</button><button class="secondary" onclick="copyMessage()">Copy wish</button><button class="secondary" onclick="celebrate()">Celebrate us 🎉</button></div>
+ <p class="hint" style="margin-top:18px">To share a public website link that opens for your friends, publish this HTML file on a hosting service such as Netlify or GitHub Pages. The Share button can share the live URL after publishing. Sharing this downloaded file sends the page file, not a public website link.</p>
+</section>
+<footer>MADE FOR THE TRIO THAT TIME COULD NEVER REPLACE ♥<br><br>8 YEARS DOWN • FOREVER TO GO</footer>
+</div>
+<script>
+for(let i=0;i<95;i++){let s=document.createElement('span');s.className='star';s.textContent='✦';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(7+Math.random()*13)+'px';s.style.animationDelay=Math.random()*3+'s';document.getElementById('stars').appendChild(s)}
+function updatePage(){for(let i=1;i<=3;i++){let v=document.getElementById('n'+i).value||'Bestie '+i;document.getElementById('n'+i+'show').textContent=v}document.getElementById('wishShow').textContent=document.getElementById('wish').value;celebrate();document.getElementById('story').scrollIntoView({behavior:'smooth'})}
+function floatOne(){let e=document.createElement('span');e.className='floating';e.textContent=['♥','♡','✨','💗','✦','🎉'][Math.floor(Math.random()*6)];e.style.left=Math.random()*100+'%';e.style.fontSize=(15+Math.random()*24)+'px';e.style.color=['#ffabc7','#ffe0a6','#fff0f2'][Math.floor(Math.random()*3)];e.style.setProperty('--dx',(Math.random()*110-55)+'px');e.style.animationDuration=(6+Math.random()*6)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),13000)}
+function celebrate(){for(let i=0;i<36;i++)setTimeout(floatOne,i*55)}
+setInterval(floatOne,850);
+async function copyMessage(){let names=[n1.value,n2.value,n3.value].join(' • ');let txt=`${names}\n\n${wish.value}\n\nHappy New Year 2027! 8 years of friendship, forever our trio. ❤️`;try{await navigator.clipboard.writeText(txt);alert('Friendship wish copied! ❤️')}catch(e){alert(txt)}}
+async function sharePage(){if(navigator.share){try{await navigator.share({title:'8 Years of Us Three ❤️',text:'Our friendship story — Happy New Year 2027!',url:location.href})}catch(e){}}else{alert('Publish this HTML file online first to get a shareable website link. Then copy that link and send it to your trio!')}}
+</script>
+</body>
+</html>
